@@ -29,6 +29,9 @@ end
 
 
 local function loadAnimDict(dict)
+    if HasAnimDictLoaded(dict) then
+        return
+    end
     RequestAnimDict(dict)
     while (not HasAnimDictLoaded(dict)) do Wait(5) end
 end
@@ -36,7 +39,7 @@ end
 local function openHouseAnim()
     loadAnimDict('anim@heists@keycard@')
     TaskPlayAnim(PlayerPedId(), 'anim@heists@keycard@', 'exit', 5.0, 1.0, -1, 16, 0, 0, 0, 0)
-    Wait(400)
+    Wait(GetAnimDuration("anim@heists@keycard@","exit") * 1000)
     ClearPedTasks(PlayerPedId())
 end
 
