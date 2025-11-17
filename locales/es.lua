@@ -1,7 +1,7 @@
 local Translations = {
     error = {
         ['missing_something'] = 'Parece que te falta algo...',
-        ['not_enough_police'] = 'No hay suficiente policía..',
+        ['not_enough_police'] = 'No hay suficientes policía..',
         ['door_open'] = 'La puerta ya esta abierta..',
         ['process_cancelled'] = 'Proceso cancelado..',
         ['didnt_work'] = 'No funcionó..',
@@ -14,7 +14,7 @@ local Translations = {
     info = {
         ['palert'] = 'Intento de robo de la casa',
         ['henter'] = '~g~E~w~ - Para Entrar',
-        ['hleave'] = '~g~E~w~ - Para salir de casa',
+        ['hleave'] = '~g~E~w~ - Para salir de la casa',
         ['aint'] = '~g~E~w~ - ',
         ['hsearch'] = 'Buscando..',
         ['hsempty'] = 'Vacío..',
